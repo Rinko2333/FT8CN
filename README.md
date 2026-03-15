@@ -5,6 +5,12 @@ Run FT8 natively on Android
 
 Check [Releases](https://github.com/N0BOY/FT8CN/releases) to download the latest apk file.
 
+## 在 Ubuntu 24 上编译运行 / Build on Ubuntu 24
+
+请参阅 **[UBUNTU_BUILD_GUIDE.md](UBUNTU_BUILD_GUIDE.md)** 获取在 Ubuntu 24 上编译和运行本项目的完整教程。
+
+For a complete guide on how to build and run this project on Ubuntu 24, see **[UBUNTU_BUILD_GUIDE.md](UBUNTU_BUILD_GUIDE.md)**.
+
 ```
 免责声明：
    FT8CN旨在研究的目的，学习如何对FT8信号进行解码、发射等操作，不对使用者操作本APP所产生的后果负责。
